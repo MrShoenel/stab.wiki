@@ -2,12 +2,12 @@
 This document is a mere export of commits made to ***stab*** with highlighted milestones. The ID of each commit can be found in parentheses.
 
 # The log
-* ([`2157361`](https://github.com/MrShoenel/stab/commit/2157361d0ece14a9c14841649ebd6c056fd0bd39)) **Introduce concept of extended state data to maintain state-params and location search and updated to 1.0.2**
+* **([`2157361`](https://github.com/MrShoenel/stab/commit/2157361d0ece14a9c14841649ebd6c056fd0bd39)) Introduce concept of extended state data to maintain state-params and location search and updated to 1.0.2**
 * ([`a143e97`](https://github.com/MrShoenel/stab/commit/a143e97a8745cbbc62a013ee1fc2ca52f05f625e)) Fix potential bug when injection is empty and do cosmetic changes to search results
-* ([`119b7ad`](https://github.com/MrShoenel/stab/commit/119b7adb4f5e09ecf189d4b170fde79e8d8776e4)) **Updated stab to v1.0.1 and made some cosmetical fixes**
+* **([`119b7ad`](https://github.com/MrShoenel/stab/commit/119b7adb4f5e09ecf189d4b170fde79e8d8776e4)) Updated stab to v1.0.1 and made some cosmetical fixes**
 * ([`9aeb367`](https://github.com/MrShoenel/stab/commit/9aeb367a749bafcb1edc12bd01212dbef30c9b1d)) Made the search case-insensitive as most people type lowercase anyway
 * ([`d2ef9f0`](https://github.com/MrShoenel/stab/commit/d2ef9f0e7ceff07ca1c5e308adf90851d3a9b2a8)) Stopped tracking of a file which should've been a test
-* ([`60f33e2`](https://github.com/MrShoenel/stab/commit/60f33e2b1bbfd54ba0af8abb9aa3fde76962d7f1)) **Enhanced the readme and upgraded stab's version to 1.0.0 so it can be released**
+* **([`60f33e2`](https://github.com/MrShoenel/stab/commit/60f33e2b1bbfd54ba0af8abb9aa3fde76962d7f1)) Enhanced the readme and upgraded stab's version to 1.0.0 so it can be released**
 * ([`413b5e3`](https://github.com/MrShoenel/stab/commit/413b5e3bd705bbe24fa07d80b181ac0e425e5172)) Tiny refactorings to the content-service to format dates consistently
 * ([`94d4f73`](https://github.com/MrShoenel/stab/commit/94d4f739f2a709c942ed05913419a550105c2c9d)) Small changes to the styles as needed for the search
 * ([`1231271`](https://github.com/MrShoenel/stab/commit/1231271e748cda59d9a9cd9ac051700c93aaf0e9)) Added the new list-type search feature to stab
@@ -17,7 +17,7 @@ This document is a mere export of commits made to ***stab*** with highlighted mi
 * ([`cedf5ff`](https://github.com/MrShoenel/stab/commit/cedf5ff9699555f7b35930c3655301482ae28f6d)) Refactored the whole List-Strategy mechanism to support arbitrary strategies
 * ([`97d905c`](https://github.com/MrShoenel/stab/commit/97d905cd8eb01fa504f3a0aad896fe0081ac3580)) Changed the comment/purpose of the ui-stateDate module
 * ([`5f60e66`](https://github.com/MrShoenel/stab/commit/5f60e664f1800e7c771c9504f4d0d56576409842)) Added the fontawesome to the local resources to avoid CDN-loading
-* ([`af0f18c`](https://github.com/MrShoenel/stab/commit/af0f18c80c65b22b60ffa3a0732f6e729f082c33)) **Changed to version 0.9.0 for first push to master. App is working fine but needs polishing.**
+* **([`af0f18c`](https://github.com/MrShoenel/stab/commit/af0f18c80c65b22b60ffa3a0732f6e729f082c33)) Changed to version 0.9.0 for first push to master. App is working fine but needs polishing.**
 * ([`79295dc`](https://github.com/MrShoenel/stab/commit/79295dc027f4bb9e4bf8ddb2e2836e6ffb935346)) Changes to the content-service and article-controller regarding (meta-)articles
 * ([`149d7d4`](https://github.com/MrShoenel/stab/commit/149d7d4ed8ed8b0fa21fb03ea7d880ac2bd3f68a)) Improved the default template and refactored the content directory structure
 * ([`e8fea2d`](https://github.com/MrShoenel/stab/commit/e8fea2dacb3aca29cdde7cfe41232ec5de85269b)) Change from ui-sref to href in the navigation
@@ -50,4 +50,4 @@ This document is a mere export of commits made to ***stab*** with highlighted mi
 * ([`d9f4a29`](https://github.com/MrShoenel/stab/commit/d9f4a299f537f7580a219fcaf477b68a9dd6be2e)) Initial project configuration for Grunt, Bower, the package, tsd-typings and tslint.
 * ([`7ff8f83`](https://github.com/MrShoenel/stab/commit/7ff8f83fc78460ef37d1078805d422470dcd74d4)) Added a first readme.md
 * ([`80184e1`](https://github.com/MrShoenel/stab/commit/80184e1b44f7a7577628dd5819f42696dd113f13)) Changed license to Apache 2.0
-* ([`4dfb1ef`](https://github.com/MrShoenel/stab/commit/4dfb1ef3c44f681f697ff04e8b186911d392af8a)) **Initial commit**
+* ([`4dfb1ef`](https://github.com/MrShoenel/stab/commit/4dfb1ef3c44f681f697ff04e8b186911d392af8a)) Initial commit
