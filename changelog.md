@@ -2,6 +2,7 @@
 This document is a mere export of commits made to ***stab*** with highlighted milestones. The ID of each commit can be found in parentheses.
 
 # The log
+* **([`91190c5`](https://github.com/MrShoenel/stab/commit/91190c5c6dbdc18f97ad0d82c0c57b4ca8bc1541)) Upgraded stab to v1.4.4 after mostly cosmetical fixes**
 * ([`d87116c`](https://github.com/MrShoenel/stab/commit/d87116c6681a9ded477dd81ec672e720075b0fea)) Merge branch 'develop'
 * ([`cf9a167`](https://github.com/MrShoenel/stab/commit/cf9a167a786acd4e748e32c92ebb5a2bf7cd6a36)) Merge branch 'feature/cosmetics' into develop
 * ([`22f89d4`](https://github.com/MrShoenel/stab/commit/22f89d4308cba446f188969327213edc68112940)) Added a function to real-URI-decode strings (might look ugly in titles or breadcrumbs)
