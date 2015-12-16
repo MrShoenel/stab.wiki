@@ -2,6 +2,9 @@
 This document is a mere export of commits made to ***stab*** with highlighted milestones. The ID of each commit can be found in parentheses.
 
 # The log
+* ([`1f31688`](https://github.com/MrShoenel/stab/commit/1f31688d290f659661902c49bcbb16be40607438)) Re-added link to my blog due to earlier merge-conflict with readme.md
+* ([`f43f30f`](https://github.com/MrShoenel/stab/commit/f43f30f8cc5816cb215580d9adb15793a4515a32)) Added the minimum scorer certainty to the articleList's directive's injectable parameters
+* ([`2ba213a`](https://github.com/MrShoenel/stab/commit/2ba213a928b13fea47ae87ea2e2ace4c15beee98)) Polished code for list-strategies to have itemsList() as abstract method
 * **([`d9731de`](https://github.com/MrShoenel/stab/commit/d9731de9f512e7992e8a3a96411f67b8e242fb6c)) Update stab to v1.4.6 for new release**
 * ([`01aee82`](https://github.com/MrShoenel/stab/commit/01aee82be496e33dd2052ca20a79ae0115db6e50)) Articles' content is now hashed so that lastMod is now only updated if necessary and set to 'auto'
 * **([`7c8bc11`](https://github.com/MrShoenel/stab/commit/7c8bc117c84d26b9b6f02b4e0f95cd83f9691100)) Update stab to v1.4.5 so we can release it.**
