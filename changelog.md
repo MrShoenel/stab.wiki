@@ -2,6 +2,8 @@
 This document is a mere export of commits made to ***stab*** with highlighted milestones. The ID of each commit can be found in parentheses.
 
 # The log
+* **([`d9731de`](https://github.com/MrShoenel/stab/commit/d9731de9f512e7992e8a3a96411f67b8e242fb6c)) Update stab to v1.4.6 for new release**
+* ([`01aee82`](https://github.com/MrShoenel/stab/commit/01aee82be496e33dd2052ca20a79ae0115db6e50)) Articles' content is now hashed so that lastMod is now only updated if necessary and set to 'auto'
 * **([`7c8bc11`](https://github.com/MrShoenel/stab/commit/7c8bc117c84d26b9b6f02b4e0f95cd83f9691100)) Update stab to v1.4.5 so we can release it.**
 * ([`e522e10`](https://github.com/MrShoenel/stab/commit/e522e10bce4adfc599b469f6ee720b0c79af7361)) Merge branch 'feature/cosmetics' into develop
 * ([`c377bb5`](https://github.com/MrShoenel/stab/commit/c377bb57c3510d9d531ab2505972af369780ffa8)) Cleaned up the navigation and fixed issues where the bar was visible when it shouldn't have been and when it stayed visible
