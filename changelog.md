@@ -2,6 +2,7 @@
 This document is a mere export of commits made to ***stab*** with highlighted milestones. The ID of each commit can be found in parentheses.
 
 # The log
+* **([`9f4abb1`](https://github.com/MrShoenel/stab/commit/9f4abb12d38859acacb5bbfd2c3e43883ded4662)) Latest changelog with all changes for Stab v1.5.6**
 * ([`edd9b08`](https://github.com/MrShoenel/stab/commit/edd9b08962f8dd419502b2d9fe4040dae76e1367)) Updated the package.json to the latest version of Stab
 * ([`b02f249`](https://github.com/MrShoenel/stab/commit/b02f249d7f176c403f7e75e17a7cf8f2226091f0)) Updated the readme with the feature 'Content-Transform'
 * ([`45b2ce1`](https://github.com/MrShoenel/stab/commit/45b2ce13dc1ad1343fc7ba0046a8f01df6ba96aa)) Added a simple ContentTransformer that can process links to other articles with the "stab-ref"-attribute
