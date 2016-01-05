@@ -2,6 +2,24 @@
 This document is a mere export of commits made to ***stab*** with highlighted milestones. The ID of each commit can be found in parentheses.
 
 # The log
+* ([`638d024`](https://github.com/MrShoenel/stab/commit/638d024124e03f09db40288048bbabf08229c299)) Merge branch 'develop' into 'master'
+* **([`5891d62`](https://github.com/MrShoenel/stab/commit/5891d627a4450b65de24154be630a66676597bf8)) Upgrade Stab to v1.5.8 after various Grunt-based fixes**
+* ([`6a83c49`](https://github.com/MrShoenel/stab/commit/6a83c490963e2e7384dc97aa9386904e36c2b8a0)) Merge branch 'develop'
+* ([`f8dc307`](https://github.com/MrShoenel/stab/commit/f8dc307a6f7d6c7d656c1bbedd153e617c9a6a18)) Update readme and added an 'Extensions'-section with stab-gh-comments
+* ([`e3036cd`](https://github.com/MrShoenel/stab/commit/e3036cdbdd10ca25200572e13a5987a43838d8d1)) Allow grunt-typescript task to generate declarations
+* ([`61b8513`](https://github.com/MrShoenel/stab/commit/61b85139514d96a8ad41a7c8610b1154eaaac52a)) Made the grunt-task for cleaning to work with the --force flag
+* ([`980ba77`](https://github.com/MrShoenel/stab/commit/980ba773e5d2f74ad2d4acd9c3493d590e865bb5)) Fixed a problem with the 'optimize'-taksk
+* ([`b3f2093`](https://github.com/MrShoenel/stab/commit/b3f209375dc8e6f27bd903838675f4285dd9d408)) Removed the 'exec:changelog' task from the 'default'-task for Stab
+* ([`d9cd9a9`](https://github.com/MrShoenel/stab/commit/d9cd9a942e5b4567a9318f07f402bd1769a0d1d4)) Changes to Gruntfile to copy- and watch-tasks for cleaner publishing and to avoid watch-conflicts
+* ([`920c8a4`](https://github.com/MrShoenel/stab/commit/920c8a470f0da2c52538088f94e177e488f88492)) Merge branch 'develop' into 'master'
+* ([`4d65e01`](https://github.com/MrShoenel/stab/commit/4d65e01488953485ec4e6aa8687debfe122d0ef0)) Merge branch 'develop' of https://github.com/MrShoenel/stab into develop
+* **([`efe3c1a`](https://github.com/MrShoenel/stab/commit/efe3c1a50e949e00ba34320d8490c14f1f10c7a6)) Upgrade Stab to v1.5.7**
+* **([`c69e306`](https://github.com/MrShoenel/stab/commit/c69e30609e9dc0ac09c5aad2499074d4334c6129)) Upgrade Stab to v1.4.6**
+* ([`5836402`](https://github.com/MrShoenel/stab/commit/5836402acd7b8ff62e67da01708b7bca7b774c0f)) Merge branch 'fix/auto-lastmod' into develop
+* ([`2c83533`](https://github.com/MrShoenel/stab/commit/2c835335ed0371dc06b0b635460b6b7e4dfe4b76)) Retrieve and reuse existing last-modification timestamps if the hash validates
+* ([`8c94818`](https://github.com/MrShoenel/stab/commit/8c9481883b46fd30ca9c5562cc3dd49f6e6b4c47)) Transformed the last-modified helpers into a helper-object
+* ([`8644e95`](https://github.com/MrShoenel/stab/commit/8644e95c796b15c7f790a94a76ccc67a804c730b)) Accept the last modified meta tag in multiple shapes now
+* ([`dea9c5e`](https://github.com/MrShoenel/stab/commit/dea9c5e2b7f494d4ea8221aa5efa8952beabe658)) Merge branch 'develop' into 'master' so we can release a new version of Stab
 * **([`9f4abb1`](https://github.com/MrShoenel/stab/commit/9f4abb12d38859acacb5bbfd2c3e43883ded4662)) Latest changelog with all changes for Stab v1.5.6**
 * ([`edd9b08`](https://github.com/MrShoenel/stab/commit/edd9b08962f8dd419502b2d9fe4040dae76e1367)) Updated the package.json to the latest version of Stab
 * ([`b02f249`](https://github.com/MrShoenel/stab/commit/b02f249d7f176c403f7e75e17a7cf8f2226091f0)) Updated the readme with the feature 'Content-Transform'
@@ -9,12 +27,17 @@ This document is a mere export of commits made to ***stab*** with highlighted mi
 * ([`a28342e`](https://github.com/MrShoenel/stab/commit/a28342e0c39e5035a20fad398190caa64131518f)) Changed the config to make the ArticleModule available to the ContentService so it can pick up ContentTransformers
 * ([`59ed556`](https://github.com/MrShoenel/stab/commit/59ed5564bbc065a9175630999e0b479cfffe0bb5)) Made the ContentService pick up ContentTransformers from the Blog.Article-namespace and use them as pre-processors
 * ([`8f91c30`](https://github.com/MrShoenel/stab/commit/8f91c30dbb8a8b3c2f1fa807c0d0455e738b281d)) Added the ContentTransformer interface and a method in the Article to apply such transformers
+* ([`d365959`](https://github.com/MrShoenel/stab/commit/d365959f977875fe6490023071d39161563a8da7)) Merge branch 'develop'
 * ([`1f31688`](https://github.com/MrShoenel/stab/commit/1f31688d290f659661902c49bcbb16be40607438)) Re-added link to my blog due to earlier merge-conflict with readme.md
 * ([`f43f30f`](https://github.com/MrShoenel/stab/commit/f43f30f8cc5816cb215580d9adb15793a4515a32)) Added the minimum scorer certainty to the articleList's directive's injectable parameters
 * ([`2ba213a`](https://github.com/MrShoenel/stab/commit/2ba213a928b13fea47ae87ea2e2ace4c15beee98)) Polished code for list-strategies to have itemsList() as abstract method
+* **([`51909d2`](https://github.com/MrShoenel/stab/commit/51909d27408c98e373bfada19a227cbeaf06cb29)) Merge branch 'develop' with fix for 'auto-lastmod' so we can release new version v1.4.6**
 * **([`d9731de`](https://github.com/MrShoenel/stab/commit/d9731de9f512e7992e8a3a96411f67b8e242fb6c)) Update stab to v1.4.6 for new release**
 * ([`01aee82`](https://github.com/MrShoenel/stab/commit/01aee82be496e33dd2052ca20a79ae0115db6e50)) Articles' content is now hashed so that lastMod is now only updated if necessary and set to 'auto'
+* ([`a7870e0`](https://github.com/MrShoenel/stab/commit/a7870e080fd20aba7d68bebe08327469052a42e7)) Update of package.json and readme.md to latest version
+* ([`11357bf`](https://github.com/MrShoenel/stab/commit/11357bf5b286eb547a17f69d82be9c4e353b8c8d)) Merge branch 'develop'
 * **([`7c8bc11`](https://github.com/MrShoenel/stab/commit/7c8bc117c84d26b9b6f02b4e0f95cd83f9691100)) Update stab to v1.4.5 so we can release it.**
+* ([`29fa005`](https://github.com/MrShoenel/stab/commit/29fa005446eb7f4c540cae74074a17ee33cb64b1)) Merge branch 'develop'
 * ([`e522e10`](https://github.com/MrShoenel/stab/commit/e522e10bce4adfc599b469f6ee720b0c79af7361)) Merge branch 'feature/cosmetics' into develop
 * ([`c377bb5`](https://github.com/MrShoenel/stab/commit/c377bb57c3510d9d531ab2505972af369780ffa8)) Cleaned up the navigation and fixed issues where the bar was visible when it shouldn't have been and when it stayed visible
 * ([`3cc47a5`](https://github.com/MrShoenel/stab/commit/3cc47a5dd3ef6e385178d0c1669ee5f44183d302)) Disallowed mobile zooming
@@ -22,13 +45,17 @@ This document is a mere export of commits made to ***stab*** with highlighted mi
 * ([`c6e7b49`](https://github.com/MrShoenel/stab/commit/c6e7b49f3c6760bc7b0885503870fce8650a1d61)) Added attribute 'inject' to ArticleListDirective and a method to parse its content to an IKVStore<any>
 * ([`351487c`](https://github.com/MrShoenel/stab/commit/351487cfa0a5d8db1a0bcda9a0a9dd187d6b2bae)) Added missing references for oclazyload which could lead to build errors
 * ([`abfc9f9`](https://github.com/MrShoenel/stab/commit/abfc9f944a59b9e10558161414a9732c0d89ffde)) Added the Jaro Winkler string distance method for searching
+* **([`91190c5`](https://github.com/MrShoenel/stab/commit/91190c5c6dbdc18f97ad0d82c0c57b4ca8bc1541)) Upgraded stab to v1.4.4 after mostly cosmetical fixes**
+* ([`d87116c`](https://github.com/MrShoenel/stab/commit/d87116c6681a9ded477dd81ec672e720075b0fea)) Merge branch 'develop'
 * ([`cf9a167`](https://github.com/MrShoenel/stab/commit/cf9a167a786acd4e748e32c92ebb5a2bf7cd6a36)) Merge branch 'feature/cosmetics' into develop
 * ([`22f89d4`](https://github.com/MrShoenel/stab/commit/22f89d4308cba446f188969327213edc68112940)) Added a function to real-URI-decode strings (might look ugly in titles or breadcrumbs)
 * ([`6c03abf`](https://github.com/MrShoenel/stab/commit/6c03abf5c03499347c45a3d0d5b7ab275d7940a6)) Added the ability to tag articles with 'draft' so they won't be included in the content.json.
 * ([`1fd3316`](https://github.com/MrShoenel/stab/commit/1fd331680d3220c19122970db06589d60d248b91)) Ignore TypeScript and *.map files in user's dependencies
 * ([`c1cba87`](https://github.com/MrShoenel/stab/commit/c1cba87390d27aa0a5046ec70b08d38b2da13dc1)) Merge branch 'feature/cosmetics' into develop
 * ([`b3d642b`](https://github.com/MrShoenel/stab/commit/b3d642b391ba372bd38d72ed287e1b8306585b36)) Added a default title which can be defined and hidden and additional transitions
+* ([`3aa33f8`](https://github.com/MrShoenel/stab/commit/3aa33f84356c91c4f3f86a0c169bb0faa46881d1)) Merge branch 'develop'
 * ([`32ffcb3`](https://github.com/MrShoenel/stab/commit/32ffcb3a02ba8d56766d1dc3e8781ab5d9396418)) Force serial loading of read-state's files to avoid situations where the module is not yet present
+* ([`0d73adc`](https://github.com/MrShoenel/stab/commit/0d73adc7a85983e5d1ab242d8a98580b79275794)) Added link to my blog to the readme.md
 * **([`1c19874`](https://github.com/MrShoenel/stab/commit/1c1987439aaacf3b2eb8f806df26e6e2fac5401a)) Updated stab to v1.4.3 after having made two small fixes on the wrong branch ;)**
 * ([`3221e65`](https://github.com/MrShoenel/stab/commit/3221e6593cfafaacfb08d29a4548da8808ad9748)) Added processing of content in sub-directories and implemented a simple teaser-algorithm
 * ([`622115b`](https://github.com/MrShoenel/stab/commit/622115b329383ff7336947164acd6d348ebbebe0)) Fixed a small type that led to displaying the article's content twice
