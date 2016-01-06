@@ -2,6 +2,9 @@
 This document is a mere export of commits made to ***stab*** with highlighted milestones. The ID of each commit can be found in parentheses.
 
 # The log
+* ([`0806180`](https://github.com/MrShoenel/stab/commit/0806180794c7a8b7d8b65bbda1962e114b7441e9)) Merge branch 'develop'
+* ([`3ee9abf`](https://github.com/MrShoenel/stab/commit/3ee9abf57cc381e398bde948daa0b99d2ea6fec2)) Add feature description of list-strategies to readme
+* ([`18e471a`](https://github.com/MrShoenel/stab/commit/18e471ae39273bf9bafbde798b85d95068dffb06)) Update author in package.json to extended format
 * ([`638d024`](https://github.com/MrShoenel/stab/commit/638d024124e03f09db40288048bbabf08229c299)) Merge branch 'develop' into 'master'
 * **([`5891d62`](https://github.com/MrShoenel/stab/commit/5891d627a4450b65de24154be630a66676597bf8)) Upgrade Stab to v1.5.8 after various Grunt-based fixes**
 * ([`6a83c49`](https://github.com/MrShoenel/stab/commit/6a83c490963e2e7384dc97aa9386904e36c2b8a0)) Merge branch 'develop'
